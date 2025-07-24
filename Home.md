@@ -1,7 +1,7 @@
 # H340 Arduino Not Detected on Linux
 🧾 **Problem**
 
-`CH340-based Arduino doesn't show up as /dev/ttyUSB0.`
+CH340-based Arduino doesn't show up as /dev/ttyUSB0.
 
 dmesg | grep ttyUSB
 usbfs: interface 0 claimed by ch341 while 'brltty' sets config #1
