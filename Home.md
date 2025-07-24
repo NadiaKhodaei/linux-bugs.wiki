@@ -1,15 +1,15 @@
 # H340 Arduino Not Detected on Linux
-🧾 Problem
+🧾 **Problem**
 
 `CH340-based Arduino doesn't show up as /dev/ttyUSB0.`
 
 
-dmesg shows:
+**dmesg shows:**
 
 usbfs: interface 0 claimed by ch341 while 'brltty' sets config #1
 ch341-uart converter now disconnected from ttyUSB0
 
-✅ Fix
+✅ **Fix**
 1. Remove or disable brltty:
 
 `sudo apt purge brltty`
@@ -34,10 +34,3 @@ Then:
 
 `ls /dev/ttyUSB0`
 
-🧪 Notes
-
-    Use a proper USB data cable.
-
-    Run lsusb to confirm CH340 (should show 1a86:7523).
-
-    Works with Arduino IDE and avrdude.
