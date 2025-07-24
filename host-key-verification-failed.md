@@ -1,0 +1,2 @@
+host key mismatch warning because the SSH key of the server at IP has changed, and your local machine thinks this might be a security threat
+`ssh-keygen -f "/home/username/.ssh/known_hosts" -R "ip-addr"`
