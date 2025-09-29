@@ -69,6 +69,8 @@ sudo rsync -aAXv / /mnt/nvme --exclude={"/mnt/nvme","/proc","/sys","/tmp","/dev"
 ### Get PARTUUID of NVMe Partition
 ```bash
 lsblk -o NAME,UUID,PARTUUID
+sudo blkid /dev/nvme0n1p1
+
 ```
 Example:
 ```
